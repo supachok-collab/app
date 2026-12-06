@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cheeze Admin</title>
+<meta name="apple-mobile-web-app-title" content="Cheeze Admin">
+<meta name="theme-color" content="#EF5F7F">
+<link rel="apple-touch-icon" href="admin.png">
+<link rel="icon" type="image/png" href="admin.png">
+<link rel="manifest" href="admin.webmanifest">
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#ffffff;color:#414042;font-family:-apple-system,'Noto Sans Thai',sans-serif;text-align:center}img{width:120px;height:120px;border-radius:28px}a{color:#414042;font-weight:700}.hint{max-width:300px;font-size:15px;opacity:.9;line-height:1.5}</style>
+</head><body>
+<img src="admin.png" alt="Cheeze Admin">
+<div style="font-size:22px;font-weight:800">Cheeze Admin</div>
+<div class="hint" id="h">กำลังเปิดแอป…</div>
+<a href="https://script.google.com/a/macros/cheezeevent.com/s/AKfycbzxxSIRW2FYxIvfjUNIZwKo6HXImWBwphDDb9Aemu5btTSdOdGmEqwvIaU4Ld0UDwhBrg/exec?app=admin">แตะที่นี่ถ้าแอปไม่เปิดเอง</a>
+<script>
+var go='https://script.google.com/a/macros/cheezeevent.com/s/AKfycbzxxSIRW2FYxIvfjUNIZwKo6HXImWBwphDDb9Aemu5btTSdOdGmEqwvIaU4Ld0UDwhBrg/exec?app=admin';
+var standalone=navigator.standalone||matchMedia('(display-mode: standalone)').matches;
+var seen=false;try{seen=localStorage.getItem('ca_seen')==='1';localStorage.setItem('ca_seen','1');}catch(e){}
+var installed=standalone||seen||/[?&]open=1/.test(location.search);
+if(installed){location.replace(go);}
+else{document.getElementById('h').innerHTML='ติดตั้งครั้งแรก: กดปุ่ม <b>แชร์</b> แล้วเลือก <b>เพิ่มไปยังหน้าจอโฮม</b><br>(Android: เมนู ⋮ → เพิ่มลงในหน้าจอหลัก)<br><br>หลังติดตั้ง กดไอคอนบนหน้าจอเพื่อเข้าใช้งาน';}
+</script>
+</body></html>
